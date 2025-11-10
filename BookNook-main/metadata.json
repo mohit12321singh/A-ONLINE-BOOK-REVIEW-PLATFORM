@@ -1,0 +1,5 @@
+{
+  "name": "Book Review Platform",
+  "description": "A MERN stack application where users can discover, add, and review books. This platform features user authentication, book management, and a comprehensive review system with ratings.",
+  "requestFramePermissions": []
+}
